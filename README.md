@@ -47,9 +47,9 @@ The avatar on the cursor color is the GitHub organization's. The dark one is the
 
 ## Social pictures
 
-| Social preview, 1280 × 640 | README banner, dark | README banner, light |
-| :-: | :-: | :-: |
-| <img src="social/ttheme-social.png" width="240" alt="ttheme social preview"> | <img src="social/ttheme-banner-dark.png" width="240" alt="ttheme README banner, dark"> | <img src="social/ttheme-banner-light.png" width="240" alt="ttheme README banner, light"> |
+| Social preview, 1280 × 640 | README banner, dark | README banner, light | X header, 1500 × 500 |
+| :-: | :-: | :-: | :-: |
+| <img src="social/ttheme-social.png" width="200" alt="ttheme social preview"> | <img src="social/ttheme-banner-dark.png" width="200" alt="ttheme README banner, dark"> | <img src="social/ttheme-banner-light.png" width="200" alt="ttheme README banner, light"> | <img src="social/ttheme-x-banner.png" width="200" alt="ttheme X header"> |
 
 ## Colors
 
