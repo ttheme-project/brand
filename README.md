@@ -7,7 +7,7 @@
 
 <p align="center">The logos, colors and pictures of <a href="https://github.com/ttheme-project/ttheme">ttheme</a>.</p>
 
-Every file here comes in SVG, which scales to any size, and PNG. Each layout comes in four colors: color for dark grounds, color for light grounds, black and white.
+The logos come in SVG, which scales to any size, and PNG. The social and link pictures come in PNG. Each layout comes in four colors: color for dark grounds, color for light grounds, black and white.
 
 ## Mark
 
@@ -43,13 +43,27 @@ The name alone, for when the mark already sits nearby.
 | <img src="tile/ttheme-tile-dark.svg" height="64" alt="ttheme app tile, dark"> | <img src="tile/ttheme-tile-light.svg" height="64" alt="ttheme app tile, light"> | <img src="avatar/ttheme-avatar-cursor.svg" height="64" alt="ttheme avatar on the cursor color"> | <img src="avatar/ttheme-avatar-dark.svg" height="64" alt="ttheme avatar, dark"> |
 | [SVG](tile/ttheme-tile-dark.svg) · [PNG](tile/ttheme-tile-dark.png) | [SVG](tile/ttheme-tile-light.svg) · [PNG](tile/ttheme-tile-light.png) | [SVG](avatar/ttheme-avatar-cursor.svg) · [PNG](avatar/ttheme-avatar-cursor.png) | [SVG](avatar/ttheme-avatar-dark.svg) · [PNG](avatar/ttheme-avatar-dark.png) |
 
-The avatar on the cursor color is the GitHub organization's. The dark one is the X account's.
+The avatar on the cursor color is the GitHub organization's and the Gravatar profile's. The dark one is the X account's.
 
 ## Social pictures
 
 | Social preview, 1280 × 640 | README banner, dark | README banner, light | X header, 1500 × 500 |
 | :-: | :-: | :-: | :-: |
 | <img src="social/ttheme-social.png" width="200" alt="ttheme social preview"> | <img src="social/ttheme-banner-dark.png" width="200" alt="ttheme README banner, dark"> | <img src="social/ttheme-banner-light.png" width="200" alt="ttheme README banner, light"> | <img src="social/ttheme-x-banner.png" width="200" alt="ttheme X header"> |
+
+| Gravatar header, 1280 × 288 |
+| :-: |
+| <img src="social/ttheme-gravatar-header.png" width="400" alt="ttheme Gravatar header"> |
+
+The left of the Gravatar header stays empty because the avatar sits there.
+
+## Link pictures
+
+One for each place a profile links to, 1280 × 720.
+
+| Site | Browse | GitHub | Discord | X |
+| :-: | :-: | :-: | :-: | :-: |
+| <img src="link/ttheme-link-site.png" width="150" alt="ttheme link picture, Site"> | <img src="link/ttheme-link-browse.png" width="150" alt="ttheme link picture, Browse"> | <img src="link/ttheme-link-github.png" width="150" alt="ttheme link picture, GitHub"> | <img src="link/ttheme-link-discord.png" width="150" alt="ttheme link picture, Discord"> | <img src="link/ttheme-link-x.png" width="150" alt="ttheme link picture, X"> |
 
 ## Colors
 
