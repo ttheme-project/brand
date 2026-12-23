@@ -57,6 +57,12 @@ The avatar on the cursor color is the GitHub organization's and the Gravatar pro
 
 The left of the Gravatar header stays empty because the avatar sits there.
 
+The social previews of the other repositories, 1280 × 640:
+
+| marketplace | aninames | brand |
+| :-: | :-: | :-: |
+| <img src="social/ttheme-repo-marketplace.png" width="250" alt="marketplace social preview"> | <img src="social/ttheme-repo-aninames.png" width="250" alt="aninames social preview"> | <img src="social/ttheme-repo-brand.png" width="250" alt="brand social preview"> |
+
 ## Link pictures
 
 One for each place a profile links to, 1280 × 720.
