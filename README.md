@@ -67,7 +67,7 @@ One for each place a profile links to, 1280 × 720.
 
 ## Palette pictures
 
-The mark in four palettes, each over its sixteen ANSI colors, 1080 × 1080.
+The mark in four palettes, on the notch of the header and the link pictures, 1080 × 1080.
 
 | hatsune-miku | megurine-luka | akemi-homura | kita-ikuyo |
 | :-: | :-: | :-: | :-: |
