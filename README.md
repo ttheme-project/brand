@@ -7,7 +7,7 @@
 
 <p align="center">The logos, colors and pictures of <a href="https://github.com/ttheme-project/ttheme">ttheme</a>.</p>
 
-The logos come in SVG, which scales to any size, and PNG. The social and link pictures come in PNG. Each layout comes in four colors: color for dark grounds, color for light grounds, black and white.
+The logos come in SVG, which scales to any size, and PNG. The social, link and palette pictures come in PNG. Each layout comes in four colors: color for dark grounds, color for light grounds, black and white.
 
 ## Mark
 
@@ -65,6 +65,14 @@ One for each place a profile links to, 1280 × 720.
 | :-: | :-: | :-: | :-: | :-: |
 | <img src="link/ttheme-link-site.png" width="150" alt="ttheme link picture, Site"> | <img src="link/ttheme-link-browse.png" width="150" alt="ttheme link picture, Browse"> | <img src="link/ttheme-link-github.png" width="150" alt="ttheme link picture, GitHub"> | <img src="link/ttheme-link-discord.png" width="150" alt="ttheme link picture, Discord"> | <img src="link/ttheme-link-x.png" width="150" alt="ttheme link picture, X"> |
 
+## Palette pictures
+
+The mark in four palettes, each over its sixteen ANSI colors, 1080 × 1080.
+
+| hatsune-miku | megurine-luka | akemi-homura | kita-ikuyo |
+| :-: | :-: | :-: | :-: |
+| <img src="palette/ttheme-palette-hatsune-miku.png" width="180" alt="ttheme mark in hatsune-miku"> | <img src="palette/ttheme-palette-megurine-luka.png" width="180" alt="ttheme mark in megurine-luka"> | <img src="palette/ttheme-palette-akemi-homura.png" width="180" alt="ttheme mark in akemi-homura"> | <img src="palette/ttheme-palette-kita-ikuyo.png" width="180" alt="ttheme mark in kita-ikuyo"> |
+
 ## Colors
 
 The mark has no fixed colors. It wears the palette it sits on, three of the palette's colors, each lifted toward the foreground until it reads at 3:1 on the background:
@@ -75,7 +83,7 @@ The mark has no fixed colors. It wears the palette it sits on, three of the pale
 | The lower bar of `>`, behind | selection |
 | `ω` | cursor |
 
-The color files here wear ttheme's default palette, hatsune-miku:
+The color files here, apart from the palette pictures, wear ttheme's default palette, hatsune-miku:
 
 | Part | On dark | On light |
 | --- | --- | --- |
