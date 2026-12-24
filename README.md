@@ -113,10 +113,11 @@ In black and white, the lower bar is the same ink at 60% so it still reads as ly
 
 ## Where they come from
 
-Nothing here is drawn by hand. Every file is drawn from [`src/core/mark.ts`](https://github.com/ttheme-project/ttheme/blob/main/src/core/mark.ts), the one source of the mark, and the wordmark in the ttheme repository:
+Nothing here is drawn by hand. [`draw.ts`](draw.ts) draws every file from [`src/core/mark.ts`](https://github.com/ttheme-project/ttheme/blob/main/src/core/mark.ts), the one source of the mark, and the wordmark in the ttheme repository. With the two repositories side by side, from ttheme's `site/`:
 
 ```sh
-mise run brand ~/Projects/brand
+TTHEME_BUILD_OFFICIAL=fetch bun ../src/bin.ts build
+bun ../../brand/draw.ts
 ```
 
 Change the mark there, then draw these files again.
